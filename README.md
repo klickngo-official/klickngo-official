@@ -72,10 +72,11 @@ Brand Personality: Professional · Modern · Reliable · Premium
 
 <p>
   <img src="https://img.shields.io/badge/Development-In%20Progress-38A9E8?style=for-the-badge" />
-</p>-
-- [ ] Project Setup
+</p>
 
 - [ ] UI/UX Development
+
+- [ ] project set up
 
 - [ ] Homepage Development
   
