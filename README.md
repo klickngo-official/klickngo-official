@@ -25,13 +25,21 @@ Our goal is to provide reliable, practical, and quality-oriented services that m
 
 Feature| Description
 🏠 Homepage| Modern company introduction
+
 👥 About Us| Company profile, vision & mission
+
 🛠️ Services| Service catalog and details
+
 🖼️ Gallery| Project documentation
+
 📅 Booking| Service booking through WhatsApp
+
 📱 Contact| Direct customer communication
+
 🌙 Theme| Light & Dark Mode
+
 🌐 Language| Indonesian & English
+
 🔐 Admin Dashboard| Company content management
 
 ---
@@ -40,8 +48,11 @@ Feature| Description
 
 <p>
   <img src="https://img.shields.io/badge/Frontend-To%20Be%20Determined-155EEF?style=flat-square" />
+  
   <img src="https://img.shields.io/badge/Backend-Supabase-3ECF8E?style=flat-square" />
+  
   <img src="https://img.shields.io/badge/Database-PostgreSQL-336791?style=flat-square" />
+  
   <img src="https://img.shields.io/badge/Authentication-Supabase-3ECF8E?style=flat-square" />
 </p>---
 
@@ -63,11 +74,17 @@ Brand Personality: Professional · Modern · Reliable · Premium
   <img src="https://img.shields.io/badge/Development-In%20Progress-38A9E8?style=for-the-badge" />
 </p>- [ ] Project Setup
 - [ ] UI/UX Development
+
 - [ ] Homepage Development
+  
 - [ ] Services Pages
+
 - [ ] Supabase Integration
+
 - [ ] Admin Dashboard
+
 - [ ] Booking Integration
+
 - [ ] Testing & Deployment
 
 ---
